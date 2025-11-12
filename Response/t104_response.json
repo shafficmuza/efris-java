@@ -1,4 +1,0 @@
-All T104 variants failed. See individual *_request_*.json and *_response_*.json for details.
-[T104][AP04][sigTry=1] HTTP 200  returnCode=38, returnMessage=Signature value is invalid!  (no key)
-[T104][AP04][sigTry=2] HTTP 200  returnCode=38, returnMessage=Signature value is invalid!  (no key)
-[T104][AP04][sigTry=3] HTTP 200  returnCode=38, returnMessage=Signature value is invalid!  (no key)
