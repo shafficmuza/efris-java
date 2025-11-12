@@ -1,0 +1,30 @@
+{
+  "data" : {
+    "content" : "eyJ0aW4iOiIxMDAzNTAxNTMyIiwiZGV2aWNlTm8iOiIxMDAzNTAxNTMyXzAxIiwiYnJuIjoiMTcyNzA4IiwidGF4cGF5ZXJJRCI6IjEifQ==",
+    "dataDescription" : {
+      "codeType" : "0",
+      "encryptCode" : "0",
+      "zipCode" : "0"
+    },
+    "signature" : "V+H6e7v4r4KE7TPL/RJcmsRUfrV1KD9a+TQ0sE16yZZa4sMAUgyabQVh0COiTu+W2h8WekA/jc9/z05d54OzeUaddKI5X2LOH88T7SdquNGjfG2fQXAgT0d54aXlbJJQefkRKp0HT6UyD519qWCvTbqJP4dfl5UAVWX7q2xDyX/2QXwvBdBwgYaiC4tbKw7fSPANvfiLNDaOi8zbjsdyCvi6Fn6+6HAMsj/GPGu3EwUM8FhKa0JMQNURb/0o3Netvqb69cCo3kPzeAgbRZ6eGrPP3kc30rLM7UmPTfhxyEe2JnddVyQurw0JWyGd8w87OuQlMgWjsYSPV/9DVe0sdQ=="
+  },
+  "globalInfo" : {
+    "appId" : "AP04",
+    "version" : "1.1.20191201",
+    "dataExchangeId" : "8ecab562f37e434f91b39ca2657a78c8",
+    "interfaceCode" : "T104",
+    "requestCode" : "TP",
+    "requestTime" : "2025-11-11 21:10:46",
+    "responseCode" : "TA",
+    "userName" : "admin",
+    "deviceMAC" : "FFFFFFFFFFFF",
+    "deviceNo" : "1003501532_01",
+    "tin" : "1003501532",
+    "brn" : "172708",
+    "taxpayerID" : "1",
+    "longitude" : "0.0",
+    "latitude" : "0.0",
+    "agentType" : "0"
+  },
+  "returnStateInfo" : { }
+}
